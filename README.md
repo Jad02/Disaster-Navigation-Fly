@@ -8,6 +8,8 @@ trials.
 <!-- Replace with the public YouTube URL when available. -->
 **[Watch the demo](YOUTUBE_URL)**
 
+**Award:** 2nd place at the Fly Brain & Tiny Machines hackathon.
+
 ## Project overview
 
 The robot is asked to find a caller while navigating around an obstacle. The
